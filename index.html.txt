@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Projeto Figma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Projeto criado por Mario Luiz</h1>
+
+    <p>Página desenvolvida com HTML, CSS e JavaScript.</p>
+
+    <button onclick="clicou()">Clique aqui</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
